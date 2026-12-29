@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roorroodhaabaa06-commits.github.io/roro-portfolio/sitemap.xml
