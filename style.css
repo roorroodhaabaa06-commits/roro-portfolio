@@ -201,3 +201,23 @@ header .logo {
     border-radius: 7px;
     cursor: pointer;
 }
+#posts {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #f4f7fb;
+    border-radius: 12px;
+}
+
+#posts h2 {
+    color: #142d4e;
+    text-align: center;
+}
+
+#posts .experience-card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
